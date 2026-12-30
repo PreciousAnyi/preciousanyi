@@ -1,41 +1,37 @@
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center">
+  <a href="https://preciousifeanyi.com"><img src="assets/hero.png" width="846" alt="Hi, I'm Precious. Software engineer. I learn by building."></a>
+</p>
 
-# [![TypingSVG](https://readme-typing-svg.demolab.com?lines=Hey!+You+Are+Welcome+To+My+Profile;My+Name+Is+PRECIOUS+IFEANYI;I+Am+Passionate+About+Coding;I+Learn+By+Doing)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://preciousifeanyi.com"><img src="assets/link-website.png" width="160" alt="Website"></a>
+  <a href="https://preciousifeanyi.com/cv"><img src="assets/link-cv.png" width="160" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/precious-ifeanyi-anuforo/"><img src="assets/link-linkedin.png" width="160" alt="LinkedIn"></a>
+  <a href="https://preciousifeanyi.com/messages"><img src="assets/link-message.png" width="160" alt="Message"></a>
+</p>
 
-<h1 align="center">
-Hi, I'm Precious Ifeanyi. <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px">
-</h1>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+I build web and mobile apps with React, Next.js and React Native.
 
-### I am a fullstack web developer. MongoDb, Express, ReactJs, VueJs, Nodejs, NextJs, Nuxtjs, GraphQL. 
-### `I learn by doing....`
+## Apps I've built
 
-![](https://komarev.com/ghpvc/?username=preciousanyi&style=for-the-badge&color=blue&labelColor=000000)<a href="https://www.github.com/preciousanyi" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/preciousanyi?logo=github&style=for-the-badge&color=0C7DBE&labelColor=000000" /></a><a href="https://www.twitter.com/codenamepresh" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/codenamepresh?logo=twitter&style=for-the-badge&color=0C7DBE&labelColor=000000"
-/></a>[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+2348146424033)
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+Tap any app to see what it does and how I made it.
 
-- #### 🔭 I’m currently working on my coding skills.
-- #### 👯 I’m open to collaborate on Software Engineering projects.
+<p align="center">
+  <a href="https://preciousifeanyi.com/engineer/pika"><img src="assets/app-pika.png" width="418" alt="Pika: bookkeeping and stock for shops"></a>
+  <a href="https://preciousifeanyi.com/engineer/areagists"><img src="assets/app-areagists.png" width="418" alt="AreaGists: chat with people in your area"></a>
+  <a href="https://preciousifeanyi.com/engineer/prepai"><img src="assets/app-prepai.png" width="418" alt="PrepAI: practise interviews out loud"></a>
+  <a href="https://preciousifeanyi.com/engineer/mywill"><img src="assets/app-mywill.png" width="418" alt="MyWillApp: helps family find what you own"></a>
+  <a href="https://preciousifeanyi.com/engineer/ekopark"><img src="assets/app-ekopark.png" width="418" alt="EkoPark: find and book a parking space"></a>
+  <a href="https://preciousifeanyi.com/engineer/redcard"><img src="assets/app-redcard.png" width="418" alt="RedCard: exam offences, handled fairly"></a>
+</p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center">
+  <a href="https://preciousifeanyi.com/engineer/pika"><img src="assets/downloads.png" width="418" alt="10,000+ downloads of Pika on Google Play"></a>
+  <a href="https://preciousifeanyi.com/leader"><img src="assets/journey.png" width="418" alt="Meet the Leader. See my journey."></a>
+</p>
 
-# Contact 
-* [LinkedIn](https://www.linkedin.com/in/precious-ifeanyi-anuforo/)
-* [Twitter](https://x.com/CodeNamePresh)
-* [Email](mailto:messagepreciousifeanyi.api@gmail.com)
+## What I build with
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=preciousanyi&layout=compact)](https://github.com/preciousanyi/github-readme-stats)
-
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=preciousanyi&show_icons=true&theme=radical)
-
-<h2 align="left">Support:</h2>
-<p><a href="https://buymeacoffee.com/preciousifeanyi"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="iamnaeto" /></a></p><br><br><br><br><br>
-
-![image](https://github.com/PreciousAnyi/preciousanyi/blob/main/Precious%20ifeanyi.png)
-
+<p align="center">
+  <img src="assets/tools-app.png" width="418" alt="Web and mobile: React, Next.js, React Native, Expo, Vue">
+  <img src="assets/tools-server.png" width="418" alt="Behind the scenes: TypeScript, Node.js, GraphQL, Docker">
+</p>
