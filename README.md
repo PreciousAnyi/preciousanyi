@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://preciousifeanyi.com"><img src="assets/link-website.png" width="160" alt="Website"></a>
-  <a href="https://preciousifeanyi.com/cv"><img src="assets/link-cv.png" width="160" alt="CV"></a>
-  <a href="https://www.linkedin.com/in/precious-ifeanyi-anuforo/"><img src="assets/link-linkedin.png" width="160" alt="LinkedIn"></a>
-  <a href="https://preciousifeanyi.com/messages"><img src="assets/link-message.png" width="160" alt="Message"></a>
+  <a href="https://preciousifeanyi.com"><img src="assets/link-website.png" width="140" alt="Website"></a>
+  <a href="https://preciousifeanyi.com/cv"><img src="assets/link-cv.png" width="140" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/precious-ifeanyi-anuforo/"><img src="assets/link-linkedin.png" width="140" alt="LinkedIn"></a>
+  <a href="https://preciousifeanyi.com/messages"><img src="assets/link-message.png" width="140" alt="Message"></a>
 </p>
 
 I build web and mobile apps with React, Next.js and React Native.
